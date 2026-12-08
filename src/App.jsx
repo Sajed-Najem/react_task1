@@ -1,5 +1,6 @@
 import Navbar from "./assets/components/Navbar"
 import Hero from "./assets/components/Hero"
+import Portfolio from "./assets/components/Portfolio"
 
 
 function App() {
@@ -9,7 +10,7 @@ function App() {
     <>
     <Navbar/>
     <Hero/>
-    <h1 className="text-amber-700">hello</h1>
+    <Portfolio/>
     
 
 
