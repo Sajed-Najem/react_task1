@@ -5,7 +5,7 @@ export default function Portfolio() {
             <section className=" text-[#2c3e50] bg-white flex flex-col gap-7 justify-center  items-center py-16">
 
 
-               
+
                 <h2 className="uppercase md:text-5xl text-4xl font-bold">
                     portfolio
                 </h2>
@@ -23,18 +23,27 @@ export default function Portfolio() {
                     <div className="h-1 w-30 rounded bg-[#2c3e50]"></div>
                 </div>
 
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center">
+                    <img className="w-70 h-63 rounded-[10px]"
+                        src="src\assets\cabin.webp"
+                    />
+                    <img className="w-70 h-63 rounded-[10px]"
+                        src="src\assets\cake.webp"
+                    />
+                    <img className="w-70 h-63 rounded-[10px]"
+                        src="src\assets\circus.webp"
+                    />
+                    <img className="w-70 h-63 rounded-[10px]"
+                        src="src\assets\game.webp"
+                    />
+                    <img className="w-70 h-63 rounded-[10px]"
+                        src="src\assets\safe.webp"
+                    />
+                    <img className="w-70 h-63 rounded-[10px]"
+                        src="src\assets\submarine.webp"
+                    />
 
-                 <img className="w-60 h-63.75"
-                    src="src\avatr.svg"
-                />
-                
-                <p className="md:text-[20px] text-[18px]">
-                    Graphic Artist - Web Designer - Illustrator
-                </p>
-
-
-
-
+                </div>
             </section>
 
         </>

@@ -2,11 +2,11 @@ export default function Hero() {
 
     return (
         <>
-            <section className=" text-white bg-[#1ABC9C]  flex flex-col gap-7 justify-center  items-center py-16">
+            <section className=" text-white bg-[#1ABC9C]  flex flex-col gap-7 justify-center  items-center pt-32 pb-16">
 
 
                 <img className="w-60 h-63.75"
-                    src="src\avatr.svg"
+                    src="src\assets\avatr.svg"
                 />
                 <h1 className="uppercase md:text-[64px] text-5xl font-bold">
                     Start Bootstrap

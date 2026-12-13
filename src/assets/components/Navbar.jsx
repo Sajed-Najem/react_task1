@@ -3,7 +3,7 @@ export default function Navbar() {
     return (
 
         <>
-            <header className=" text-white font-bold uppercase px-10 flex items-center justify-between bg-[#2c3e50] h-20">
+            <header className=" fixed top-0 inset-x-0 z-50 text-white font-bold uppercase px-10 flex items-center justify-between bg-[#2c3e50] h-20">
 
                 
 
