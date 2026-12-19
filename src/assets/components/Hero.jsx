@@ -9,7 +9,7 @@ export default function Hero() {
                     src="src\assets\avatr.svg"
                 />
                 <img className="w-60 h-63.75"
-                    src=".\menu.svg"
+                    src="src\menu.svg"
                 />
                 
                 <h1 className="uppercase md:text-[64px] text-5xl font-bold">
